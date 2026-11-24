@@ -1,30 +1,30 @@
 {
   "season": 2026,
-  "throughWeek": 10,
+  "throughWeek": 11,
   "regularSeasonWeeks": 14,
   "teams": [
     {
       "teamId": 9,
       "name": "Wyld Stallyns",
-      "points": 16,
+      "points": 17,
       "rank": 1
     },
     {
       "teamId": 1,
       "name": "Walker, Kenneth Ranger",
-      "points": 13,
+      "points": 15,
       "rank": 2
-    },
-    {
-      "teamId": 6,
-      "name": "Team Jamie",
-      "points": 13,
-      "rank": 3
     },
     {
       "teamId": 7,
       "name": "Daniel's Driven Team",
-      "points": 13,
+      "points": 15,
+      "rank": 3
+    },
+    {
+      "teamId": 6,
+      "name": "Team Jamie",
+      "points": 14,
       "rank": 4
     },
     {
@@ -34,26 +34,26 @@
       "rank": 5
     },
     {
+      "teamId": 5,
+      "name": "Saquon Deez Nuts",
+      "points": 11,
+      "rank": 6
+    },
+    {
       "teamId": 11,
       "name": "De'Von to Break Down and Cry",
-      "points": 9,
-      "rank": 6
+      "points": 10,
+      "rank": 7
     },
     {
       "teamId": 12,
       "name": "Praise JA",
       "points": 9,
-      "rank": 7
+      "rank": 8
     },
     {
       "teamId": 2,
       "name": "Taylor Sailors",
-      "points": 9,
-      "rank": 8
-    },
-    {
-      "teamId": 5,
-      "name": "Saquon Deez Nuts",
       "points": 9,
       "rank": 9
     },
@@ -66,13 +66,13 @@
     {
       "teamId": 8,
       "name": "C0KER COLA",
-      "points": 7,
+      "points": 8,
       "rank": 11
     },
     {
       "teamId": 10,
       "name": "Team Ethan",
-      "points": 3,
+      "points": 5,
       "rank": 12
     }
   ]
