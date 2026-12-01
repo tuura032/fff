@@ -2,7 +2,7 @@
   "season": 2026,
   "league": "877873",
   "leagueName": "Fantasy Football Fantasy",
-  "updated": "2026-11-24T08:41:54Z",
+  "updated": "2026-12-01T10:33:48Z",
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 6,
   "entryFee": 25.0,
@@ -267,7 +267,7 @@
       "budget": 200
     }
   },
-  "throughWeek": 11,
+  "throughWeek": 12,
   "weeks": [
     {
       "week": 1,
@@ -1742,6 +1742,140 @@
           "weekPoints": 0
         }
       ]
+    },
+    {
+      "week": 12,
+      "scoreToBeat": 114.6,
+      "games": [
+        {
+          "home": 11,
+          "away": 5,
+          "homeScore": 153.0,
+          "awayScore": 106.5,
+          "winner": 11
+        },
+        {
+          "home": 1,
+          "away": 10,
+          "homeScore": 132.5,
+          "awayScore": 117.9,
+          "winner": 1
+        },
+        {
+          "home": 8,
+          "away": 3,
+          "homeScore": 114.6,
+          "awayScore": 126.3,
+          "winner": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeScore": 106.6,
+          "awayScore": 105.9,
+          "winner": 7
+        },
+        {
+          "home": 9,
+          "away": 4,
+          "homeScore": 125.1,
+          "awayScore": 72.9,
+          "winner": 9
+        },
+        {
+          "home": 12,
+          "away": 2,
+          "homeScore": 83.6,
+          "awayScore": 125.4,
+          "winner": 2
+        }
+      ],
+      "teams": [
+        {
+          "teamId": 1,
+          "score": 132.5,
+          "h2h": 1,
+          "topHalf": 1,
+          "weekPoints": 2
+        },
+        {
+          "teamId": 2,
+          "score": 125.4,
+          "h2h": 1,
+          "topHalf": 1,
+          "weekPoints": 2
+        },
+        {
+          "teamId": 3,
+          "score": 126.3,
+          "h2h": 1,
+          "topHalf": 1,
+          "weekPoints": 2
+        },
+        {
+          "teamId": 4,
+          "score": 72.9,
+          "h2h": 0,
+          "topHalf": 0,
+          "weekPoints": 0
+        },
+        {
+          "teamId": 5,
+          "score": 106.5,
+          "h2h": 0,
+          "topHalf": 0,
+          "weekPoints": 0
+        },
+        {
+          "teamId": 6,
+          "score": 105.9,
+          "h2h": 0,
+          "topHalf": 0,
+          "weekPoints": 0
+        },
+        {
+          "teamId": 7,
+          "score": 106.6,
+          "h2h": 1,
+          "topHalf": 0,
+          "weekPoints": 1
+        },
+        {
+          "teamId": 8,
+          "score": 114.6,
+          "h2h": 0,
+          "topHalf": 0,
+          "weekPoints": 0
+        },
+        {
+          "teamId": 9,
+          "score": 125.1,
+          "h2h": 1,
+          "topHalf": 1,
+          "weekPoints": 2
+        },
+        {
+          "teamId": 10,
+          "score": 117.9,
+          "h2h": 0,
+          "topHalf": 1,
+          "weekPoints": 1
+        },
+        {
+          "teamId": 11,
+          "score": 153.0,
+          "h2h": 1,
+          "topHalf": 1,
+          "weekPoints": 2
+        },
+        {
+          "teamId": 12,
+          "score": 83.6,
+          "h2h": 0,
+          "topHalf": 0,
+          "weekPoints": 0
+        }
+      ]
     }
   ],
   "standings": [
@@ -1752,18 +1886,18 @@
       "owner": "Daniel Sha",
       "logo": "https://images.uncyclomedia.co/uncyclopedia/en/2/28/Billted.jpg",
       "abbrev": "WYLD",
-      "points": 17,
+      "points": 19,
       "prevRank": 1,
-      "h2hPoints": 9,
-      "topHalfPoints": 8,
+      "h2hPoints": 10,
+      "topHalfPoints": 9,
       "finalRank": null,
-      "record": "9-2",
-      "pointsFor": 1211.4,
-      "pointsAgainst": 1006.8,
-      "averageScore": 110.1,
-      "avgLast3": 109.7,
+      "record": "10-2",
+      "pointsFor": 1336.5,
+      "pointsAgainst": 1079.7,
+      "averageScore": 111.4,
+      "avgLast3": 115.2,
       "luckIndex": 1,
-      "streak": "W2"
+      "streak": "W3"
     },
     {
       "rank": 2,
@@ -1772,18 +1906,18 @@
       "owner": "Paul Tuu",
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
       "abbrev": "TUUR",
-      "points": 15,
+      "points": 17,
       "prevRank": 2,
-      "h2hPoints": 8,
-      "topHalfPoints": 7,
+      "h2hPoints": 9,
+      "topHalfPoints": 8,
       "finalRank": null,
-      "record": "8-3",
-      "pointsFor": 1325.9,
-      "pointsAgainst": 1167.3,
-      "averageScore": 120.5,
-      "avgLast3": 123.4,
+      "record": "9-3",
+      "pointsFor": 1458.4,
+      "pointsAgainst": 1285.2,
+      "averageScore": 121.5,
+      "avgLast3": 129.4,
       "luckIndex": 1,
-      "streak": "W5"
+      "streak": "W6"
     },
     {
       "rank": 3,
@@ -1792,18 +1926,18 @@
       "owner": "Daniel Sen",
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
       "abbrev": "DDT",
-      "points": 15,
-      "prevRank": 4,
-      "h2hPoints": 6,
+      "points": 16,
+      "prevRank": 3,
+      "h2hPoints": 7,
       "topHalfPoints": 9,
       "finalRank": null,
-      "record": "6-5",
-      "pointsFor": 1278.7,
-      "pointsAgainst": 1300.1,
-      "averageScore": 116.2,
-      "avgLast3": 125.8,
-      "luckIndex": -3,
-      "streak": "W1"
+      "record": "7-5",
+      "pointsFor": 1385.3,
+      "pointsAgainst": 1406.0,
+      "averageScore": 115.4,
+      "avgLast3": 121.8,
+      "luckIndex": -2,
+      "streak": "W2"
     },
     {
       "rank": 4,
@@ -1813,17 +1947,17 @@
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
       "abbrev": "SUGA",
       "points": 14,
-      "prevRank": 3,
+      "prevRank": 4,
       "h2hPoints": 6,
       "topHalfPoints": 8,
       "finalRank": null,
-      "record": "6-5",
-      "pointsFor": 1283.0,
-      "pointsAgainst": 1223.7,
-      "averageScore": 116.6,
-      "avgLast3": 111.2,
+      "record": "6-6",
+      "pointsFor": 1388.9,
+      "pointsAgainst": 1330.3,
+      "averageScore": 115.7,
+      "avgLast3": 110.8,
       "luckIndex": -2,
-      "streak": "L1"
+      "streak": "L2"
     },
     {
       "rank": 5,
@@ -1832,97 +1966,97 @@
       "owner": "Sam Eng",
       "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/SmackTalk-LeoEspinosa/Popcorn_Stripes-02.svg",
       "abbrev": "GPT",
-      "points": 11,
+      "points": 13,
       "prevRank": 5,
-      "h2hPoints": 6,
-      "topHalfPoints": 5,
+      "h2hPoints": 7,
+      "topHalfPoints": 6,
       "finalRank": null,
-      "record": "6-5",
-      "pointsFor": 1155.9,
-      "pointsAgainst": 1132.9,
-      "averageScore": 105.1,
-      "avgLast3": 111.3,
+      "record": "7-5",
+      "pointsFor": 1282.2,
+      "pointsAgainst": 1247.5,
+      "averageScore": 106.9,
+      "avgLast3": 113.6,
       "luckIndex": 1,
-      "streak": "L1"
+      "streak": "W1"
     },
     {
       "rank": 6,
+      "teamId": 11,
+      "name": "De'Von to Break Down and Cry",
+      "owner": "Pat Ben",
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Linda.svg",
+      "abbrev": "RIP",
+      "points": 12,
+      "prevRank": 7,
+      "h2hPoints": 4,
+      "topHalfPoints": 8,
+      "finalRank": null,
+      "record": "4-8",
+      "pointsFor": 1419.4,
+      "pointsAgainst": 1480.8,
+      "averageScore": 118.3,
+      "avgLast3": 120.8,
+      "luckIndex": -4,
+      "streak": "W1"
+    },
+    {
+      "rank": 7,
+      "teamId": 2,
+      "name": "Taylor Sailors",
+      "owner": "Casey Pir",
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/1stStringAllStars-SportsManias-RB/taylor-01.svg",
+      "abbrev": "AHOY",
+      "points": 11,
+      "prevRank": 9,
+      "h2hPoints": 6,
+      "topHalfPoints": 5,
+      "finalRank": null,
+      "record": "6-6",
+      "pointsFor": 1242.1,
+      "pointsAgainst": 1213.0,
+      "averageScore": 103.5,
+      "avgLast3": 103.8,
+      "luckIndex": 1,
+      "streak": "W1"
+    },
+    {
+      "rank": 8,
       "teamId": 5,
       "name": "Saquon Deez Nuts",
       "owner": "Nick Kub",
       "logo": "https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Teddy_OnModel.svg",
       "abbrev": "KUBI",
       "points": 11,
-      "prevRank": 9,
+      "prevRank": 6,
       "h2hPoints": 6,
       "topHalfPoints": 5,
       "finalRank": null,
-      "record": "6-5",
-      "pointsFor": 1135.4,
-      "pointsAgainst": 1164.3,
-      "averageScore": 103.2,
-      "avgLast3": 104.6,
+      "record": "6-6",
+      "pointsFor": 1241.9,
+      "pointsAgainst": 1317.3,
+      "averageScore": 103.5,
+      "avgLast3": 108.5,
       "luckIndex": 1,
-      "streak": "W2"
+      "streak": "L1"
     },
     {
-      "rank": 7,
-      "teamId": 11,
-      "name": "De'Von to Break Down and Cry",
-      "owner": "Pat Ben",
-      "logo": "https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Linda.svg",
-      "abbrev": "RIP",
-      "points": 10,
-      "prevRank": 6,
-      "h2hPoints": 3,
-      "topHalfPoints": 7,
-      "finalRank": null,
-      "record": "3-8",
-      "pointsFor": 1266.4,
-      "pointsAgainst": 1374.3,
-      "averageScore": 115.1,
-      "avgLast3": 100.9,
-      "luckIndex": -4,
-      "streak": "L3"
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "teamId": 12,
       "name": "Praise JA",
       "owner": "Dav\u00edd Hui",
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
       "abbrev": "RSTA",
       "points": 9,
-      "prevRank": 7,
+      "prevRank": 8,
       "h2hPoints": 6,
       "topHalfPoints": 3,
       "finalRank": null,
-      "record": "6-5",
-      "pointsFor": 1129.4,
-      "pointsAgainst": 1126.8,
-      "averageScore": 102.7,
-      "avgLast3": 91.6,
+      "record": "6-6",
+      "pointsFor": 1213.0,
+      "pointsAgainst": 1252.2,
+      "averageScore": 101.1,
+      "avgLast3": 85.8,
       "luckIndex": 3,
-      "streak": "L1"
-    },
-    {
-      "rank": 9,
-      "teamId": 2,
-      "name": "Taylor Sailors",
-      "owner": "Casey Pir",
-      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/1stStringAllStars-SportsManias-RB/taylor-01.svg",
-      "abbrev": "AHOY",
-      "points": 9,
-      "prevRank": 8,
-      "h2hPoints": 5,
-      "topHalfPoints": 4,
-      "finalRank": null,
-      "record": "5-6",
-      "pointsFor": 1116.7,
-      "pointsAgainst": 1129.4,
-      "averageScore": 101.5,
-      "avgLast3": 98.8,
-      "luckIndex": 1,
       "streak": "L2"
     },
     {
@@ -1937,13 +2071,13 @@
       "h2hPoints": 3,
       "topHalfPoints": 5,
       "finalRank": null,
-      "record": "3-8",
-      "pointsFor": 1125.6,
-      "pointsAgainst": 1223.4,
-      "averageScore": 102.3,
-      "avgLast3": 104.4,
+      "record": "3-9",
+      "pointsFor": 1198.5,
+      "pointsAgainst": 1348.5,
+      "averageScore": 99.9,
+      "avgLast3": 81.7,
       "luckIndex": -2,
-      "streak": "L2"
+      "streak": "L3"
     },
     {
       "rank": 11,
@@ -1957,13 +2091,13 @@
       "h2hPoints": 5,
       "topHalfPoints": 3,
       "finalRank": null,
-      "record": "5-6",
-      "pointsFor": 1079.3,
-      "pointsAgainst": 1042.6,
-      "averageScore": 98.1,
-      "avgLast3": 96.6,
+      "record": "5-7",
+      "pointsFor": 1193.9,
+      "pointsAgainst": 1168.9,
+      "averageScore": 99.5,
+      "avgLast3": 108.9,
       "luckIndex": 2,
-      "streak": "W1"
+      "streak": "L1"
     },
     {
       "rank": 12,
@@ -1972,18 +2106,18 @@
       "owner": "Ethan Hil",
       "logo": "http://i.imgur.com/DwJXoX2.jpg",
       "abbrev": "hils",
-      "points": 5,
+      "points": 6,
       "prevRank": 12,
       "h2hPoints": 3,
-      "topHalfPoints": 2,
+      "topHalfPoints": 3,
       "finalRank": null,
-      "record": "3-8",
-      "pointsFor": 986.3,
-      "pointsAgainst": 1202.4,
-      "averageScore": 89.7,
-      "avgLast3": 100.8,
-      "luckIndex": 1,
-      "streak": "W1"
+      "record": "3-9",
+      "pointsFor": 1104.2,
+      "pointsAgainst": 1334.9,
+      "averageScore": 92.0,
+      "avgLast3": 113.4,
+      "luckIndex": 0,
+      "streak": "L1"
     }
   ],
   "playoffs": null,
