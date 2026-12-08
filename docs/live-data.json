@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "throughWeek": 12,
+  "throughWeek": 13,
   "regularSeasonWeeks": 14,
   "teams": [
     {
@@ -10,57 +10,57 @@
       "rank": 1
     },
     {
-      "teamId": 1,
-      "name": "Walker, Kenneth Ranger",
-      "points": 17,
+      "teamId": 7,
+      "name": "Daniel's Driven Team",
+      "points": 18,
       "rank": 2
     },
     {
-      "teamId": 7,
-      "name": "Daniel's Driven Team",
-      "points": 16,
+      "teamId": 1,
+      "name": "Walker, Kenneth Ranger",
+      "points": 17,
       "rank": 3
     },
     {
       "teamId": 6,
       "name": "Team Jamie",
-      "points": 14,
+      "points": 16,
       "rank": 4
     },
     {
       "teamId": 3,
       "name": "Chat, Draft My Team",
-      "points": 13,
+      "points": 15,
       "rank": 5
     },
     {
       "teamId": 11,
       "name": "De'Von to Break Down and Cry",
-      "points": 12,
+      "points": 14,
       "rank": 6
+    },
+    {
+      "teamId": 5,
+      "name": "Saquon Deez Nuts",
+      "points": 13,
+      "rank": 7
     },
     {
       "teamId": 2,
       "name": "Taylor Sailors",
       "points": 11,
-      "rank": 7
+      "rank": 8
     },
     {
-      "teamId": 5,
-      "name": "Saquon Deez Nuts",
-      "points": 11,
-      "rank": 8
+      "teamId": 4,
+      "name": "Ultimate Fulfillment",
+      "points": 10,
+      "rank": 9
     },
     {
       "teamId": 12,
       "name": "Praise JA",
       "points": 9,
-      "rank": 9
-    },
-    {
-      "teamId": 4,
-      "name": "Ultimate Fulfillment",
-      "points": 8,
       "rank": 10
     },
     {
