@@ -2,7 +2,7 @@
   "season": 2026,
   "league": "877873",
   "leagueName": "Fantasy Football Fantasy",
-  "updated": "2026-12-15T09:55:32Z",
+  "updated": "2026-12-22T19:01:45Z",
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 6,
   "entryFee": 25.0,
@@ -2389,5 +2389,51 @@
     }
   ],
   "playoffs": null,
-  "postseason": []
+  "postseason": [
+    {
+      "week": 15,
+      "tier": "WINNERS_BRACKET",
+      "home": 11,
+      "away": 3,
+      "homeScore": 143.3,
+      "awayScore": 76.2,
+      "winner": 11
+    },
+    {
+      "week": 15,
+      "tier": "WINNERS_BRACKET",
+      "home": 7,
+      "away": 6,
+      "homeScore": 94.0,
+      "awayScore": 131.0,
+      "winner": 6
+    },
+    {
+      "week": 15,
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": 5,
+      "away": 4,
+      "homeScore": 129.6,
+      "awayScore": 133.8,
+      "winner": 4
+    },
+    {
+      "week": 15,
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": 2,
+      "away": 12,
+      "homeScore": 75.0,
+      "awayScore": 134.6,
+      "winner": 12
+    },
+    {
+      "week": 15,
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": 8,
+      "away": 10,
+      "homeScore": 84.2,
+      "awayScore": 96.6,
+      "winner": 10
+    }
+  ]
 }
