@@ -1601,8 +1601,8 @@
     {"week": 15, "teamId": 12, "slot": 5, "playerId": 4600981, "name": "Pat Bryant", "pos": 3, "proTeamId": 7, "points": 17.9},
     {"week": 15, "teamId": 12, "slot": 2, "playerId": 4601080, "name": "Raheim Sanders", "pos": 2, "proTeamId": 5, "points": 11.200000000000001},
     {"week": 15, "teamId": 12, "slot": 23, "playerId": 4696981, "name": "Cam Skattebo", "pos": 2, "proTeamId": 19, "points": 18.700000000000003},
-    {"week": 16, "teamId": 1, "slot": 17, "playerId": 2971573, "name": "Ka'imi Fairbairn", "pos": 5, "proTeamId": 34, "points": 1.0},
+    {"week": 16, "teamId": 1, "slot": 17, "playerId": 2971573, "name": "Ka'imi Fairbairn", "pos": 5, "proTeamId": 34, "points": 6.0},
     {"week": 16, "teamId": 1, "slot": 4, "playerId": 4258173, "name": "Nico Collins", "pos": 3, "proTeamId": 34, "points": 2.8},
-    {"week": 16, "teamId": 5, "slot": 4, "playerId": 4432708, "name": "Marvin Harrison Jr.", "pos": 3, "proTeamId": 34, "points": 2.4000000000000004}
+    {"week": 16, "teamId": 5, "slot": 4, "playerId": 4432708, "name": "Marvin Harrison Jr.", "pos": 3, "proTeamId": 34, "points": 15.600000000000001}
   ]
 }
