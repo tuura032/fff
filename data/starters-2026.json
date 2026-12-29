@@ -1625,11 +1625,13 @@
     {"week": 16, "teamId": 3, "slot": 23, "playerId": 3117251, "name": "Christian McCaffrey", "pos": 2, "proTeamId": 25, "points": 7.2},
     {"week": 16, "teamId": 3, "slot": 4, "playerId": 4262921, "name": "Justin Jefferson", "pos": 3, "proTeamId": 16, "points": 8.9},
     {"week": 16, "teamId": 3, "slot": 2, "playerId": 4361579, "name": "Javonte Williams", "pos": 2, "proTeamId": 6, "points": 5.4},
+    {"week": 16, "teamId": 3, "slot": 4, "playerId": 4426388, "name": "Jameson Williams", "pos": 3, "proTeamId": 8, "points": 13.0},
     {"week": 16, "teamId": 3, "slot": 2, "playerId": 4685702, "name": "Quinshon Judkins", "pos": 2, "proTeamId": 5, "points": 4.5},
     {"week": 16, "teamId": 3, "slot": 17, "playerId": 4686361, "name": "Cam Little", "pos": 5, "proTeamId": 30, "points": 18.0},
     {"week": 16, "teamId": 5, "slot": 16, "playerId": -16024, "name": "Chargers D/ST", "pos": 16, "proTeamId": 24, "points": 8.0},
     {"week": 16, "teamId": 5, "slot": 17, "playerId": 3124084, "name": "Joey Slye", "pos": 5, "proTeamId": 10, "points": 6.0},
     {"week": 16, "teamId": 5, "slot": 5, "playerId": 4428718, "name": "Tre Tucker", "pos": 3, "proTeamId": 13, "points": 1.3},
+    {"week": 16, "teamId": 5, "slot": 2, "playerId": 4429795, "name": "Jahmyr Gibbs", "pos": 2, "proTeamId": 8, "points": 22.4},
     {"week": 16, "teamId": 5, "slot": 0, "playerId": 4431611, "name": "Caleb Williams", "pos": 1, "proTeamId": 3, "points": 9.4},
     {"week": 16, "teamId": 5, "slot": 23, "playerId": 4432665, "name": "Brock Bowers", "pos": 4, "proTeamId": 13, "points": 14.5},
     {"week": 16, "teamId": 5, "slot": 4, "playerId": 4432708, "name": "Marvin Harrison Jr.", "pos": 3, "proTeamId": 34, "points": 15.600000000000001},
@@ -1640,6 +1642,7 @@
     {"week": 16, "teamId": 9, "slot": 4, "playerId": 4362628, "name": "Ja'Marr Chase", "pos": 3, "proTeamId": 4, "points": 11.5},
     {"week": 16, "teamId": 9, "slot": 4, "playerId": 4430878, "name": "Jaxon Smith-Njigba", "pos": 3, "proTeamId": 26, "points": 22.700000000000003},
     {"week": 16, "teamId": 9, "slot": 23, "playerId": 4569173, "name": "Rhamondre Stevenson", "pos": 2, "proTeamId": 17, "points": 6.4},
+    {"week": 16, "teamId": 9, "slot": 17, "playerId": 4689936, "name": "Jake Bates", "pos": 5, "proTeamId": 8, "points": 5.0},
     {"week": 16, "teamId": 9, "slot": 2, "playerId": 4711533, "name": "Ollie Gordon II", "pos": 2, "proTeamId": 15, "points": 14.299999999999999},
     {"week": 16, "teamId": 9, "slot": 5, "playerId": 4870653, "name": "KC Concepcion", "pos": 3, "proTeamId": 5, "points": 4.0},
     {"week": 16, "teamId": 12, "slot": 16, "playerId": -16026, "name": "Seahawks D/ST", "pos": 16, "proTeamId": 26, "points": 9.0},
@@ -1647,7 +1650,9 @@
     {"week": 16, "teamId": 12, "slot": 0, "playerId": 3918298, "name": "Josh Allen", "pos": 1, "proTeamId": 2, "points": 32.1},
     {"week": 16, "teamId": 12, "slot": 23, "playerId": 4038815, "name": "Rico Dowdle", "pos": 2, "proTeamId": 23, "points": 3.6},
     {"week": 16, "teamId": 12, "slot": 2, "playerId": 4239996, "name": "Travis Etienne Jr.", "pos": 2, "proTeamId": 18, "points": 6.2},
+    {"week": 16, "teamId": 12, "slot": 4, "playerId": 4595348, "name": "Malik Nabers", "pos": 3, "proTeamId": 19, "points": 5.1000000000000005},
     {"week": 16, "teamId": 12, "slot": 5, "playerId": 4600981, "name": "Pat Bryant", "pos": 3, "proTeamId": 7, "points": 22.1},
+    {"week": 16, "teamId": 12, "slot": 2, "playerId": 4696981, "name": "Cam Skattebo", "pos": 2, "proTeamId": 19, "points": 3.3000000000000003},
     {"week": 16, "teamId": 12, "slot": 4, "playerId": 4869645, "name": "Caleb Douglas", "pos": 3, "proTeamId": 15, "points": 22.0}
   ]
 }
